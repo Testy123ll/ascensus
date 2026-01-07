@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ascensus Society | Elite Mastermind</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">ASCENSUS <span class="logo-thin">SOCIETY</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#society">The Society</a></li>
+                <li><a href="#mastermind">Mastermind</a></li>
+                <li><a href="#apply" class="btn-nav">Request Invitation</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <script>
+        const mobileBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+
+        mobileBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileBtn.classList.toggle('open');
+        });
+    </script>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="fade-in-up">Where Elite Service-Based Leaders<br>Gain Clarity, Strategy, and Direction</h1>
+            <p class="fade-in-up delay-1">A private society for established business owners seeking higher-level thinking and strategic momentum.</p>
+            <div class="cta-group fade-in-up delay-2">
+                <a href="#apply" class="btn btn-gold">Request an Invitation</a>
+                <a href="#how-it-works" class="btn btn-outline-light">Learn How It Works</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Is This For You Section (Cream) -->
+    <section class="section-cream" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Is Ascensus Society For You?</h2>
+                <div class="gold-line"></div>
+            </div>
+            <div class="grid-3 feature-grid">
+                <div class="feature-item">
+                    <div class="icon-box">★</div>
+                    <h3>Established Owners</h3>
+                    <p>Designed for founders and CEOs running service-based businesses with significant revenue and proven success.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="icon-box">⚛</div>
+                    <h3>Strategic Clarity</h3>
+                    <p>For leaders looking to refine their vision, gain actionable insights, and navigate complex challenges.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="icon-box">∞</div>
+                    <h3>Peer Network</h3>
+                    <p>Connect with a curated community of high-caliber peers, sharing knowledge and exclusive opportunities.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="#apply" class="btn btn-gold">Request Invitation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenges Section (Dark Texture + Glass) -->
+    <section class="section-dark-texture" id="challenges">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="text-white">The Challenges of Success at the Top</h2>
+                <p class="subtitle-gold">Navigating the complexities of growth</p>
+                <div style="margin: 0 auto;" class="gold-line"></div>
+            </div>
+            <div class="grid-3 glass-grid">
+                <div class="glass-card">
+                    <div class="icon-gold">⚖</div>
+                    <h3>Clarity</h3>
+                    <p class="small-text">Target: Strategic Night Vision. Seeing what others miss and planning with precision to avoid costly missteps.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="icon-gold">🤝</div>
+                    <h3>Peer Alignment</h3>
+                    <p class="small-text">Value: A Trusted Network of Leaders. No posturing, just high-level peer support from those who understand.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="icon-gold">🧭</div>
+                    <h3>Guided Strategy</h3>
+                    <p class="small-text">Outcome: Proven Pathways Forward. Frameworks that have scaled service businesses globally.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="#apply" class="btn btn-gold">Request Invitation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mastermind Section -->
+    <section class="section-cream" id="mastermind">
+        <div class="container">
+            <div class="section-header">
+                <h2>Weekly Mastermind Sessions</h2>
+                <p style="color: #666; margin-top: 10px;">Every Wednesday, 6:30pm UK time</p>
+                <div class="gold-line"></div>
+            </div>
+            <div class="grid-3">
+                <div class="feature-item">
+                    <h3>Guided Strategy</h3>
+                    <p>Discussions on offers, positioning, and growth led by industry experts.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Hot Seats</h3>
+                    <p>Real-time, personalised feedback tailored to your business challenges.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Proven Systems</h3>
+                    <p>Marketing and client acquisition frameworks specifically for service businesses.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="#apply" class="btn btn-gold">Request Invitation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-dark">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3 style="color: white; margin-bottom: 5px;">ASCENSUS SOCIETY</h3>
+                <p style="font-size: 0.8rem;">Where Elite Leaders Ascend.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+        <div class="container" style="text-align: center; font-size: 0.8rem; margin-top: 20px;">
+            &copy; 2026 Ascensus Society. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
